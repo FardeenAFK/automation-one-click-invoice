@@ -12,7 +12,7 @@ One treatment record in; a finished invoice, an email draft and a text message o
 
 **What changes.** The invoice goes out the moment the job is recorded, always in the right version, with the payment link in both the email and the text.
 
-The practice in the original story reported 280 hours and over $19,000 saved a year. That figure is theirs, from their published case study, not a promise about your business.
+The practice in the original story reported 280 hours and over $19,000 saved a year. That figure is theirs, from what they have published, not a promise about your business.
 
 ![Three jobs done by hand become outputs made automatically](docs/how-it-works.svg)
 
@@ -60,6 +60,8 @@ Read records from the practice's database and send through its real email and te
 This is my own demo build of the kind of automation described in a published case study: An unnamed dental anesthesia provider (built by SmartSuite Consulting with Make). [Read their story](https://community.make.com/t/how-to-fully-automate-your-invoicing-process-with-smartsuite-and-make/27896).
 
 I did not build their system and have not worked with them. The sample data here is made up.
+
+More automations: [afk-automations](https://github.com/FardeenAFK/afk-automations)
 
 More automations: [afk-automations](https://github.com/FardeenAFK/afk-automations)
 
