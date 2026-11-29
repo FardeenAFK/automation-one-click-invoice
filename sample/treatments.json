@@ -1,0 +1,48 @@
+[
+  {
+    "id": "T-501",
+    "patient": "Jordan Kim",
+    "email": "jordan@example.com",
+    "phone": "+1 555 0201",
+    "provider": "north",
+    "payment": "card",
+    "date": "2026-12-01",
+    "items": [
+      {
+        "code": "D9222",
+        "desc": "Deep sedation, first 15 minutes",
+        "qty": 1,
+        "price": 310.0
+      },
+      {
+        "code": "D9223",
+        "desc": "Deep sedation, each further 15 minutes",
+        "qty": 3,
+        "price": 145.0
+      }
+    ]
+  },
+  {
+    "id": "T-502",
+    "patient": "Sam Rivera",
+    "email": "sam@example.com",
+    "phone": "+1 555 0202",
+    "provider": "coast",
+    "payment": "plan",
+    "date": "2026-12-01",
+    "items": [
+      {
+        "code": "D9239",
+        "desc": "IV moderate sedation, first 15 minutes",
+        "qty": 1,
+        "price": 260.0
+      },
+      {
+        "code": "D9243",
+        "desc": "IV moderate sedation, each further 15 minutes",
+        "qty": 2,
+        "price": 120.0
+      }
+    ]
+  }
+]
